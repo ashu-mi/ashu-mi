@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi there 👋, I'm Ashutosh Mishra
 
-<!--
-**ashu-mi/ashu-mi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+💼 Civil Engineer with 8+ years of experience in:
+- Quantity Surveying
+- Estimation & Costing
+- BOQ Preparation
+- Tendering
+- Billing Engineering
+- Interior & Civil Works Execution
 
-Here are some ideas to get you started:
+📍 Based in India  
+📚 Currently learning:
+- PlanSwift
+- Bluebeam
+- Construction Estimation Software
+- Freelance Estimation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+### Civil Engineering
+- Quantity Takeoff
+- Rate Analysis
+- BOQ Preparation
+- Cost Estimation
+- Tender Documentation
+- Project Billing
+
+### Software
+- AutoCAD
+- MS Excel
+- PlanSwift
+- Bluebeam
+- STAAD Pro (Basic)
+- Revit (Learning)
+
+---
+
+## 💻 What I'm Working On
+- Construction estimation projects
+- Freelance civil engineering services
+- Learning digital tools for online work
+- Building my engineering portfolio
+
+---
+
+## 📈 GitHub Stats
+
+![Ashu's GitHub stats](https://github-readme-stats.vercel.app/api?username=ashu-mi&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashu-mi&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+- LinkedIn: www.linkedin.com/in/ashutosh-mishra
+- Email: your-email@example.com
+
+---
+
+## ⚡ Fun Fact
+I enjoy converting construction drawings into accurate estimates and learning new technologies to improve construction workflows.
